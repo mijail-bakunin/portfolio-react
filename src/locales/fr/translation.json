@@ -1,0 +1,71 @@
+{
+  "nav": {
+    "name": "HORACIO VALENZUELA",
+    "home": "ACCUEIL",
+    "blog": "BLOG",
+    "about": "À PROPOS",
+    "contact": "CONTACT"
+  },
+  "blog": {
+    "read_more": "Lire la Suite",
+    "back_to_blog": "← Retour au Blog",
+    "previous": "Précédent",
+    "next": "Suivant"
+  },
+  "chat": {
+    "head": "Chat de Support",
+    "send": "Envoyer"
+  },
+  "hero": {
+    "title": "DÉVELOPPEUR FULL STACK",
+    "button": "VOIR MON TRAVAIL"
+  },
+  "projects": {
+    "interactive_placeholder": "[ Espace UI Interactif ]"
+  },
+  "about_section": {
+    "title": "Derrière le Code",
+    "placeholder_text": "Vi veri veniversum vivus vici   |   ® NombrePendiente 2025.   |   ", 
+    "see": "Voir sur GitHub"
+  },
+  "about_page": {
+    "title": "À propos de moi",
+    "p1": "Je suis un développeur full stack spécialisé dans la création d'applications web modernes et évolutives de bout en bout. Je travaille avec des technologies comme React, Angular, Node.js, Express, Django, Spring Boot et Laravel — utilisant des langages tels que JavaScript, Python, Java/Kotlin et Ruby. Je maîtrise les bases de données SQL (PostgreSQL, MySQL) et NoSQL (MongoDB, Neo4j), et j'ai également exploré l'IA et les réseaux neuronaux. Je valorise une architecture propre, un design responsive et un développement collaboratif.",
+    "p2": "Mon objectif est toujours de fournir des solutions efficaces qui s'alignent avec de réels objectifs business.",
+    "p3": "Je suis passionné par la littérature, la photographie et la boxe.",
+    "p4": "Je veux que mes dernières paroles soient : « Je peux terrasser ce lion. »",
+    "p5": "Compétences",
+    "p6": "IA & Réseaux Neuronaux"
+  },
+  "contact_page": {
+    "title": "CONTACT",
+    "intro": "Je suis toujours ouvert à de nouvelles opportunités et collaborations. Si vous avez un projet en tête ou souhaitez simplement dire bonjour, n'hésitez pas à me contacter via mes liens sociaux ou le formulaire ci-dessous.",
+    "links": {
+      "email": "votreemail@exemple.com",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "twitter": "Twitter / X",
+      "instagram": "Instagram",
+      "discord": "Discord",
+      "telegram": "Telegram",
+      "whatsapp": "WhatsApp"
+    }
+  },
+  "contact_form": {
+    "name": "Nom",
+    "email": "Email",
+    "phone": "Téléphone (Optionnel)",
+    "inquiry_type": "Type de demande",
+    "message": "Message",
+    "submit_button": "Envoyer le message",
+    "success_title": "Merci !",
+    "success_message": "Votre message a été envoyé. Nous vous répondrons sous peu.",
+    "inquiry_options": {
+      "quote": "Demander un devis",
+      "collaboration": "Proposition de collaboration",
+      "feedback": "Retour & Suggestions",
+      "general": "Demande générale",
+      "other": "Autre"
+    }
+  }
+}

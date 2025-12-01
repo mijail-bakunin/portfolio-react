@@ -1,0 +1,422 @@
+[
+  {
+    "id": 1,
+    "slug": "mi-primer-post",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+1",
+    "title": "Mi Primer Post en el Blog",
+    "excerpt": "Este es un resumen de mi primer artículo. Aquí hablo sobre la importancia de tener un portafolio y un blog como desarrollador.",
+    "content": "<h1>¡Bienvenidos a mi blog!</h1><p>Este es el contenido completo de mi primer post. Aquí puedo usar <strong>HTML</strong> para formatear el texto, añadir imágenes, listas y mucho más.</p><p>Tener un blog es una herramienta poderosa para cualquier desarrollador. No solo te permite documentar tu proceso de aprendizaje, sino que también te posiciona como un experto en tu campo.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2025-07-31"
+  },
+  {
+    "id": 2,
+    "slug": "optimizando-react-apps",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+2",
+    "title": "5 Consejos para Optimizar Aplicaciones de React",
+    "excerpt": "Exploraremos cinco técnicas clave para mejorar el rendimiento de tus aplicaciones de React, desde el code-splitting hasta la memoización.",
+    "content": "<h1>Optimizando Aplicaciones de React</h1><p>El rendimiento es crucial. Aquí van 5 consejos:</p><ul><li><strong>1. Code-Splitting con React.lazy():</strong> Divide tu código en pequeños chunks.</li><li><strong>2. Usa React.memo para componentes funcionales:</strong> Evita re-renders innecesarios.</li><li><strong>3. Virtualiza listas largas:</strong> Usa librerías como react-window para renderizar solo los elementos visibles.</li><li><strong>4. Optimiza el contexto:</strong> Separa contextos que cambian frecuentemente de los que no.</li><li><strong>5. Analiza tu bundle:</strong> Usa herramientas como webpack-bundle-analyzer.</li></ul>",
+    "author": "Horacio Valenzuela",
+    "date": "2025-08-05"
+  },
+  {
+    "id": 3,
+    "slug": "arquitectura-limpia-en-frontend",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+3",
+    "title": "Arquitectura Limpia en el Frontend",
+    "excerpt": "Un vistazo a cómo aplicar los principios de la Arquitectura Limpia en proyectos de frontend para lograr un código más mantenible y escalable.",
+    "content": "<h1>Principios de Arquitectura Limpia</h1><p>Aplicar una arquitectura limpia no es solo para el backend. En el frontend, nos ayuda a separar la lógica de negocio de la UI, facilitando las pruebas y la evolución del código.</p><p>Discutiremos conceptos como capas de dominio, casos de uso y la capa de presentación.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2025-08-12"
+  },
+  {
+    "id": 4,
+    "slug": "la-importancia-de-ui-ux",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+4",
+    "title": "Por qué un Desarrollador Debe Entender de UI/UX",
+    "excerpt": "La línea entre el diseño y el desarrollo es cada vez más delgada. Entender los fundamentos de UI/UX puede transformar a un buen desarrollador en uno excepcional.",
+    "content": "<h1>UI/UX para Desarrolladores</h1><p>No necesitas ser un diseñador, pero entender los principios básicos de la experiencia de usuario (UX) y la interfaz de usuario (UI) te permitirá construir productos más intuitivos y exitosos. Hablaremos de jerarquía visual, consistencia y feedback al usuario.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2025-08-18"
+  },
+  {
+    "id": 5,
+    "slug": "reflexiones-de-un-viaje",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+5",
+    "title": "Reflexiones de un Viaje Reciente",
+    "excerpt": "A veces, la mejor forma de resolver un problema de código es alejarse de la pantalla. Un post más personal sobre mi último viaje y cómo me ayudó a recargar energías.",
+    "content": "<h1>Desconectar para Conectar</h1><p>Recientemente tuve la oportunidad de viajar a las montañas. El aire fresco y los paisajes me dieron una nueva perspectiva, no solo en lo personal, sino también en mi enfoque para resolver problemas complejos en el desarrollo de software. A veces, la solución no está en más horas de trabajo, sino en una mente despejada.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2025-08-25"
+  },
+  {
+    "id": 6,
+    "slug": "explorando-el-mundo-de-los-microfrontends",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+6",
+    "title": "Explorando el Mundo de los Microfrontends",
+    "excerpt": "Los microfrontends están ganando popularidad como una forma de construir aplicaciones web complejas. ¿Son la solución adecuada para tu proyecto?",
+    "content": "<h1>¿Qué son los Microfrontends?</h1><p>Imagina dividir tu aplicación frontend en piezas más pequeñas y manejables, cada una desarrollada por un equipo independiente. Esa es la promesa de los microfrontends. Analizaremos sus ventajas, desventajas y cuándo tiene sentido adoptarlos.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2025-09-01"
+  },
+  {
+    "id": 7,
+    "slug": "typescript-vs-javascript",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+7",
+    "title": "TypeScript vs. JavaScript: ¿Cuál Deberías Elegir?",
+    "excerpt": "Una comparación detallada entre TypeScript y JavaScript, explorando las ventajas del tipado estático y en qué escenarios cada uno brilla más.",
+    "content": "<h1>La Batalla de los Superset</h1><p>JavaScript es el lenguaje de la web, pero TypeScript ha llegado para quedarse. Analizaremos cómo el sistema de tipos de TypeScript puede ayudarte a escribir un código más robusto y a evitar errores comunes en tiempo de desarrollo.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2025-09-08"
+  },
+  {
+    "id": 8,
+    "slug": "el-arte-de-nombrar-variables",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+8",
+    "title": "El Arte de Nombrar Variables",
+    "excerpt": "Uno de los problemas más difíciles en la informática es nombrar las cosas. Consejos prácticos para escribir un código más legible y mantenible.",
+    "content": "<h1>Nombres que Cuentan una Historia</h1><p>Una variable bien nombrada puede hacer que tu código sea auto-documentado. Veremos convenciones de nomenclatura, la importancia del contexto y cómo evitar nombres ambiguos que confundan a tu yo del futuro.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2025-09-15"
+  },
+  {
+    "id": 9,
+    "slug": "introduccion-a-webassembly",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+9",
+    "title": "Introducción a WebAssembly (Wasm)",
+    "excerpt": "WebAssembly promete un rendimiento cercano al nativo en el navegador. ¿Qué es exactamente y cómo puedes empezar a usarlo en tus proyectos?",
+    "content": "<h1>El Futuro del Rendimiento Web</h1><p>WebAssembly no es un reemplazo de JavaScript, sino un complemento. Permite ejecutar código escrito en lenguajes como C++, Rust y Go directamente en el navegador, abriendo la puerta a aplicaciones web de alto rendimiento como juegos y editores de video.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2025-09-22"
+  },
+  {
+    "id": 10,
+    "slug": "manejando-el-estado-global-en-react",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+10",
+    "title": "Manejando el Estado Global en React",
+    "excerpt": "Desde Context API hasta Redux y Zustand. Un repaso a las diferentes herramientas para manejar el estado global en aplicaciones de React complejas.",
+    "content": "<h1>El Desafío del Estado</h1><p>A medida que una aplicación de React crece, manejar el estado se vuelve más complicado. Compararemos las soluciones más populares, discutiendo sus pros y contras para que puedas elegir la que mejor se adapte a tus necesidades.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2025-09-29"
+  },
+  {
+    "id": 11,
+    "slug": "la-vida-de-un-freelancer",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+11",
+    "title": "La Vida de un Desarrollador Freelancer",
+    "excerpt": "Libertad, flexibilidad y desafíos. Un vistazo honesto a lo que significa ser un desarrollador freelancer en el mundo actual.",
+    "content": "<h1>Ser tu Propio Jefe</h1><p>El freelancing puede ser increíblemente gratificante, pero también viene con su propio conjunto de desafíos, como la gestión del tiempo, la búsqueda de clientes y la administración de finanzas. Comparto mis experiencias y lecciones aprendidas.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2025-10-06"
+  },
+  {
+    "id": 12,
+    "slug": "escribiendo-tests-que-no-duelen",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+12",
+    "title": "Escribiendo Tests que no Duelen",
+    "excerpt": "El testing no tiene por qué ser una tarea tediosa. Estrategias para escribir tests efectivos que te den confianza en tu código sin ralentizarte.",
+    "content": "<h1>Testing con Confianza</h1><p>Desde tests unitarios con Jest hasta tests de integración con React Testing Library. Cubriremos las mejores prácticas para asegurar que tu código funciona como se espera y que los futuros cambios no rompan nada.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2025-10-13"
+  },
+  {
+    "id": 13,
+    "slug": "el-poder-de-la-linea-de-comandos",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+13",
+    "title": "El Poder de la Línea de Comandos",
+    "excerpt": "Más allá de 'npm start'. Cómo la línea de comandos puede convertirte en un desarrollador más rápido y eficiente.",
+    "content": "<h1>Tu Navaja Suiza</h1><p>La terminal es una de las herramientas más poderosas a tu disposición. Aprender a usarla eficientemente con alias, scripts y herramientas como 'grep' y 'awk' puede ahorrarte horas de trabajo.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2025-10-20"
+  },
+  {
+    "id": 14,
+    "slug": "css-moderno-flexbox-vs-grid",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+14",
+    "title": "CSS Moderno: Flexbox vs. Grid",
+    "excerpt": "¿Cuándo usar Flexbox y cuándo usar Grid? Desmitificando los dos sistemas de layout más potentes de CSS.",
+    "content": "<h1>Layouts sin Esfuerzo</h1><p>Flexbox es ideal para layouts en una dimensión (una fila o una columna), mientras que Grid brilla en layouts bidimensionales. Veremos ejemplos prácticos de ambos para que sepas exactamente cuándo usar cada uno.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2025-10-27"
+  },
+  {
+    "id": 15,
+    "slug": "como-mantenerse-actualizado-en-tecnologia",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+15",
+    "title": "Cómo Mantenerse Actualizado en Tecnología",
+    "excerpt": "El mundo del desarrollo web cambia a una velocidad vertiginosa. Estrategias para aprender continuamente sin sentirse abrumado.",
+    "content": "<h1>Aprendizaje Sostenible</h1><p>Desde seguir blogs y newsletters hasta contribuir a proyectos de código abierto. Comparto mi sistema para mantenerme al día con las últimas tendencias y tecnologías sin sufrir el 'síndrome del impostor'.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2025-11-03"
+  },
+  {
+    "id": 16,
+    "slug": "desplegando-una-app-de-node-js",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+16",
+    "title": "Guía Práctica para Desplegar una App de Node.js",
+    "excerpt": "Desde configurar un servidor hasta automatizar el despliegue con CI/CD. Una guía paso a paso para llevar tu aplicación de Node.js a producción.",
+    "content": "<h1>De Local a Global</h1><p>Cubriremos todo el proceso, incluyendo la configuración de un servidor en la nube, la gestión de variables de entorno, la configuración de un proxy inverso con Nginx y la automatización de despliegues con GitHub Actions.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2025-11-10"
+  },
+  {
+    "id": 17,
+    "slug": "el-futuro-de-los-frameworks-de-javascript",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+17",
+    "title": "El Futuro de los Frameworks de JavaScript",
+    "excerpt": "React, Vue, Svelte, Solid... ¿Qué nos depara el futuro? Un análisis de las tendencias emergentes en el ecosistema de JavaScript.",
+    "content": "<h1>Más Allá de los Tres Grandes</h1><p>Exploraremos los nuevos frameworks que están desafiando el status quo, con un enfoque en la reactividad fina, el renderizado en el servidor y la optimización del rendimiento desde el compilador.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2025-11-17"
+  },
+  {
+    "id": 18,
+    "slug": "fotografia-como-hobby-creativo",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+18",
+    "title": "La Fotografía como Hobby Creativo",
+    "excerpt": "Encontrar un escape creativo fuera del código es esencial. Cómo la fotografía me ha ayudado a ver el mundo de una manera diferente.",
+    "content": "<h1>Componiendo con Luz</h1><p>La fotografía, al igual que el código, es una mezcla de arte y técnica. Comparto mi pasión por capturar momentos, desde la elección del equipo hasta los principios de composición y post-procesado.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2025-11-24"
+  },
+  {
+    "id": 19,
+    "slug": "autenticacion-con-jwt-vs-sesiones",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+19",
+    "title": "Autenticación: JWT vs. Sesiones",
+    "excerpt": "Dos de los métodos más comunes para manejar la autenticación de usuarios. ¿Cuáles son sus diferencias y cuál es el adecuado para tu aplicación?",
+    "content": "<h1>¿Quién Eres?</h1><p>Analizaremos en profundidad cómo funcionan los JSON Web Tokens (JWT) y las sesiones basadas en cookies. Compararemos su seguridad, escalabilidad y facilidad de uso en diferentes arquitecturas de aplicaciones.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2025-12-01"
+  },
+  {
+    "id": 20,
+    "slug": "construyendo-una-api-restful-con-express",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+20",
+    "title": "Construyendo una API RESTful con Express.js",
+    "excerpt": "Un tutorial completo para crear una API robusta y bien estructurada utilizando el popular framework de Node.js, Express.",
+    "content": "<h1>Tu Primera API</h1><p>Desde la configuración inicial hasta la definición de rutas, el manejo de errores y la conexión a una base de datos. Seguiremos las mejores prácticas para construir una API que sea fácil de consumir y mantener.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2025-12-08"
+  },
+  {
+    "id": 21,
+    "slug": "el-sindrome-del-impostor-en-desarrollo",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+21",
+    "title": "Lidiando con el Síndrome del Impostor",
+    "excerpt": "Esa sensación de no ser lo suficientemente bueno es común en nuestra profesión. Estrategias para reconocerlo y superarlo.",
+    "content": "<h1>No Estás Solo</h1><p>El síndrome del impostor afecta a desarrolladores de todos los niveles. Hablaremos sobre sus causas y compartiré técnicas que me han ayudado a ganar confianza y a reconocer mi propio valor y habilidades.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2025-12-15"
+  },
+  {
+    "id": 22,
+    "slug": "web-sockets-para-comunicacion-en-tiempo-real",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+22",
+    "title": "WebSockets para Comunicación en Tiempo Real",
+    "excerpt": "Cómo construir aplicaciones interactivas como chats o dashboards en vivo utilizando el poder de los WebSockets.",
+    "content": "<h1>Conversaciones Bidireccionales</h1><p>A diferencia del tradicional modelo de petición-respuesta de HTTP, los WebSockets permiten una comunicación persistente y bidireccional entre el cliente y el servidor. Veremos cómo implementarlos con librerías como Socket.IO.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2025-12-22"
+  },
+  {
+    "id": 23,
+    "slug": "mi-setup-de-desarrollo-en-2026",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+23",
+    "title": "Mi Setup de Desarrollo en 2026",
+    "excerpt": "Un vistazo a las herramientas, extensiones de VS Code y configuraciones que uso en mi día a día para ser más productivo.",
+    "content": "<h1>Las Herramientas del Oficio</h1><p>Desde mi elección de terminal y shell hasta las extensiones de VS Code que no puedo vivir sin. Un recorrido completo por el ecosistema de herramientas que conforman mi entorno de desarrollo ideal.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2026-01-05"
+  },
+  {
+    "id": 24,
+    "slug": "graphql-una-alternativa-a-rest",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+24",
+    "title": "GraphQL: Una Alternativa Flexible a REST",
+    "excerpt": "¿Cansado de hacer múltiples peticiones a APIs REST? GraphQL podría ser la solución que estás buscando.",
+    "content": "<h1>Pide Exactamente lo que Necesitas</h1><p>GraphQL permite a los clientes solicitar exactamente los datos que necesitan, y nada más. Esto puede llevar a un mejor rendimiento y a un desarrollo de frontend más rápido. Exploraremos sus conceptos clave y cómo construir un servidor de GraphQL.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2026-01-12"
+  },
+  {
+    "id": 25,
+    "slug": "la-importancia-de-un-buen-readme",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+25",
+    "title": "La Importancia de un Buen README.md",
+    "excerpt": "El archivo README es la puerta de entrada a tu proyecto. Cómo escribir uno que sea claro, conciso y útil para otros desarrolladores.",
+    "content": "<h1>Tu Tarjeta de Presentación</h1><p>Un buen README no solo explica qué hace tu proyecto, sino también cómo instalarlo, usarlo y contribuir a él. Veremos las secciones esenciales que todo README debería tener y cómo usar Markdown para darle formato.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2026-01-19"
+  },
+  {
+    "id": 26,
+    "slug": "animaciones-web-con-framer-motion",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+26",
+    "title": "Animaciones Web con Framer Motion",
+    "excerpt": "Añadir movimiento a tus aplicaciones de React nunca ha sido tan fácil. Una introducción a Framer Motion, la librería de animación para React.",
+    "content": "<h1>Dando Vida a la UI</h1><p>Framer Motion proporciona una API declarativa y potente para crear animaciones complejas con muy poco código. Cubriremos desde animaciones básicas de entrada y salida hasta gestos y layouts animados.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2026-01-26"
+  },
+  {
+    "id": 27,
+    "slug": "docker-para-desarrolladores-web",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+27",
+    "title": "Docker para Desarrolladores Web",
+    "excerpt": "Simplifica tu entorno de desarrollo y di adiós al 'funciona en mi máquina' con Docker.",
+    "content": "<h1>Contenedores para Todos</h1><p>Docker te permite empaquetar tu aplicación y sus dependencias en un contenedor aislado que se ejecutará de la misma manera en cualquier entorno. Veremos cómo crear un Dockerfile para una aplicación web y cómo usar Docker Compose para orquestar múltiples servicios.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2026-02-02"
+  },
+  {
+    "id": 28,
+    "slug": "el-arte-del-boxeo",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+28",
+    "title": "El Arte del Boxeo: Disciplina y Enfoque",
+    "excerpt": "Más que un deporte, el boxeo es una disciplina que enseña lecciones valiosas aplicables al desarrollo de software y a la vida.",
+    "content": "<h1>La Ciencia Dulce</h1><p>El boxeo requiere disciplina, estrategia y la capacidad de pensar bajo presión. En este post, reflexiono sobre cómo los principios del boxeo, como la constancia y la adaptabilidad, me han ayudado en mi carrera como desarrollador.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2026-02-09"
+  },
+  {
+    "id": 29,
+    "slug": "serverless-que-es-y-por-que-deberia-importarte",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+29",
+    "title": "Serverless: ¿Qué es y Por Qué Debería Importarte?",
+    "excerpt": "La arquitectura 'sin servidor' está cambiando la forma en que construimos y desplegamos aplicaciones. Un vistazo a sus beneficios y casos de uso.",
+    "content": "<h1>Menos Servidores, Más Código</h1><p>Serverless no significa que no haya servidores, sino que no tienes que gestionarlos. Proveedores como AWS Lambda o Vercel Functions se encargan de la infraestructura, permitiéndote enfocarte en escribir el código de tu aplicación. Exploraremos cómo funciona y cuándo es una buena opción.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2026-02-16"
+  },
+  {
+    "id": 30,
+    "slug": "progressive-web-apps-pwa",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+30",
+    "title": "Construyendo tu Primera Progressive Web App (PWA)",
+    "excerpt": "Lleva tus aplicaciones web al siguiente nivel con funcionalidades nativas como el acceso offline y las notificaciones push.",
+    "content": "<h1>Lo Mejor de Ambos Mundos</h1><p>Las PWAs combinan lo mejor de la web y las aplicaciones nativas. Aprenderemos sobre los Service Workers, el Web App Manifest y cómo hacer que tu aplicación sea instalable en el dispositivo del usuario.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2026-02-23"
+  },
+  {
+    "id": 31,
+    "slug": "la-etica-en-la-inteligencia-artificial",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+31",
+    "title": "La Ética en la Inteligencia Artificial",
+    "excerpt": "A medida que la IA se vuelve más poderosa, las consideraciones éticas son más importantes que nunca. Una reflexión sobre el sesgo, la privacidad y la responsabilidad.",
+    "content": "<h1>Construyendo un Futuro Responsable</h1><p>La IA tiene el potencial de resolver grandes problemas, pero también presenta riesgos. Discutiremos la importancia de la transparencia, la equidad y el control humano en el diseño de sistemas de inteligencia artificial.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2026-03-02"
+  },
+  {
+    "id": 32,
+    "slug": "optimizacion-de-imagenes-para-la-web",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+32",
+    "title": "Optimización de Imágenes para la Web",
+    "excerpt": "Las imágenes suelen ser el mayor cuello de botella en el rendimiento de un sitio web. Técnicas para optimizarlas sin sacrificar la calidad.",
+    "content": "<h1>Imágenes Rápidas y Bonitas</h1><p>Desde la elección del formato correcto (JPEG, PNG, WebP, AVIF) hasta la compresión y el 'lazy loading'. Cubriremos todas las estrategias para que tus imágenes se carguen rápidamente y se vean geniales en todos los dispositivos.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2026-03-09"
+  },
+  {
+    "id": 33,
+    "slug": "patrones-de-diseno-en-javascript",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+33",
+    "title": "Patrones de Diseño Comunes en JavaScript",
+    "excerpt": "Los patrones de diseño son soluciones probadas a problemas comunes. Un repaso a patrones como Singleton, Factory y Observer en el contexto de JavaScript.",
+    "content": "<h1>Soluciones Reutilizables</h1><p>Entender los patrones de diseño puede ayudarte a escribir un código más flexible, reutilizable y mantenible. Veremos ejemplos prácticos de cómo implementar algunos de los patrones más útiles en tus proyectos de JavaScript.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2026-03-16"
+  },
+  {
+    "id": 34,
+    "slug": "mi-amor-por-la-literatura-clasica",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+34",
+    "title": "Mi Amor por la Literatura Clásica",
+    "excerpt": "De Dostoievski a Borges. Un post personal sobre cómo la lectura de los clásicos ha enriquecido mi vida y mi forma de pensar.",
+    "content": "<h1>Historias que Perduran</h1><p>La literatura clásica nos conecta con las grandes preguntas de la humanidad. Comparto algunos de mis libros y autores favoritos y por qué creo que sus historias siguen siendo tan relevantes hoy en día.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2026-03-23"
+  },
+  {
+    "id": 35,
+    "slug": "seguridad-web-101-protegiendo-tu-app",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+35",
+    "title": "Seguridad Web 101: Protegiendo tu Aplicación",
+    "excerpt": "Una introducción a las vulnerabilidades más comunes en la web (XSS, CSRF, SQL Injection) y cómo prevenirlas.",
+    "content": "<h1>Defendiendo tu Fortaleza Digital</h1><p>La seguridad no es algo que se añade al final, sino que debe ser parte integral del proceso de desarrollo. Cubriremos los principios básicos de la seguridad web y las mejores prácticas para proteger tu aplicación y a tus usuarios.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2026-03-30"
+  },
+  {
+    "id": 36,
+    "slug": "web-accessibility-a11y-para-todos",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+36",
+    "title": "Accesibilidad Web (a11y) para Todos",
+    "excerpt": "Construir una web accesible no solo es lo correcto, sino que también mejora la experiencia para todos los usuarios. Guía práctica de accesibilidad.",
+    "content": "<h1>Una Web Inclusiva</h1><p>Desde el uso de HTML semántico y atributos ARIA hasta el contraste de colores y la navegación por teclado. Veremos pasos concretos que puedes tomar para hacer tus sitios web más accesibles para personas con discapacidades.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2026-04-06"
+  },
+  {
+    "id": 37,
+    "slug": "el-ecosistema-de-vue-js",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+37",
+    "title": "Explorando el Ecosistema de Vue.js",
+    "excerpt": "Más allá del framework principal. Un vistazo a herramientas como Vuex, Vue Router y Nuxt.js que hacen de Vue un ecosistema tan potente.",
+    "content": "<h1>El Framework Progresivo</h1><p>Vue.js es conocido por su curva de aprendizaje suave y su excelente documentación. Exploraremos su ecosistema y veremos cómo sus herramientas oficiales se integran para crear aplicaciones complejas y de alto rendimiento.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2026-04-13"
+  },
+  {
+    "id": 38,
+    "slug": "trabajo-en-equipo-y-comunicacion-remota",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+38",
+    "title": "Claves para el Trabajo en Equipo y la Comunicación Remota",
+    "excerpt": "El trabajo remoto ha llegado para quedarse. Estrategias y herramientas para una colaboración efectiva en equipos distribuidos.",
+    "content": "<h1>Colaboración sin Fronteras</h1><p>La comunicación asíncrona, las reuniones efectivas y la creación de una cultura de equipo son clave para el éxito en un entorno remoto. Comparto las lecciones que he aprendido trabajando en equipos distribuidos por todo el mundo.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2026-04-20"
+  },
+  {
+    "id": 39,
+    "slug": "introduccion-a-las-bases-de-datos-nosql",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+39",
+    "title": "Introducción a las Bases de Datos NoSQL",
+    "excerpt": "No todo son tablas y relaciones. Un vistazo a los diferentes tipos de bases de datos NoSQL (documentales, clave-valor, grafos) y cuándo usarlas.",
+    "content": "<h1>Más Allá de SQL</h1><p>Las bases de datos NoSQL ofrecen flexibilidad y escalabilidad para ciertos tipos de aplicaciones. Compararemos MongoDB, Redis y Neo4j, y veremos qué tipo de problemas resuelve cada una de ellas mejor que una base de datos relacional tradicional.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2026-04-27"
+  },
+  {
+    "id": 40,
+    "slug": "el-balance-entre-trabajo-y-vida-personal",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+40",
+    "title": "El Difícil Balance entre Trabajo y Vida Personal",
+    "excerpt": "Como desarrolladores, es fácil que el trabajo consuma nuestras vidas. Estrategias para establecer límites y evitar el 'burnout'.",
+    "content": "<h1>Desconectar para Rendir Mejor</h1><p>El 'burnout' es un problema real en nuestra industria. Hablaremos de la importancia de establecer horarios, tomar descansos, tener hobbies fuera del código y saber cuándo decir 'no' para mantener una carrera sostenible y saludable a largo plazo.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2026-05-04"
+  },
+  {
+    "id": 41,
+    "slug": "rust-un-lenguaje-para-el-futuro",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+41",
+    "title": "Rust: Un Lenguaje para el Futuro",
+    "excerpt": "Amado por los desarrolladores por su rendimiento y seguridad. ¿Qué hace a Rust tan especial y por qué podría ser el próximo gran lenguaje que aprendas?",
+    "content": "<h1>Rendimiento y Seguridad sin Compromisos</h1><p>Rust ofrece la velocidad de C++ con garantías de seguridad de memoria que previenen errores comunes. Exploraremos su sistema de 'ownership' y 'borrowing', y veremos por qué se está convirtiendo en una opción popular para todo, desde sistemas embebidos hasta el desarrollo web con WebAssembly.</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2026-05-11"
+  },
+  {
+    "id": 42,
+    "slug": "reflexiones-finales-sobre-este-portafolio",
+    "thumbnail": "https://placehold.co/150x150/1a1a1a/ffffff?text=Post+42",
+    "title": "Reflexiones Finales sobre la Creación de este Portafolio",
+    "excerpt": "Un post meta sobre el proceso de diseño y desarrollo de este mismo sitio web. Las tecnologías, los desafíos y las lecciones aprendidas.",
+    "content": "<h1>Detrás de las Escenas</h1><p>Construir tu propio portafolio es un proyecto en sí mismo. En este post final, detallo las decisiones técnicas que tomé, desde la elección de React y Framer Motion hasta la implementación de la animación de partículas y el sistema de blog. ¡Espero que te haya gustado el viaje!</p>",
+    "author": "Horacio Valenzuela",
+    "date": "2026-05-18"
+  }
+]

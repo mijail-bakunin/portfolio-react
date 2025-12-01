@@ -1,0 +1,71 @@
+{
+"nav": {
+    "name": "ГОРАЦИО ВАЛЕНСУЭЛА",
+    "home": "ГЛАВНАЯ",
+    "blog": "БЛОГ",
+    "about": "ОБО МНЕ",
+    "contact": "КОНТАКТЫ"
+  },
+  "blog": {
+    "read_more": "Читать далее",
+    "back_to_blog": "← Назад в блог",
+    "previous": "Предыдущая",
+    "next": "Следующая"
+  },
+  "chat": {
+    "head": "Чат поддержки",
+    "send": "Отправить"
+  },
+  "hero": {
+    "title": "FULL STACK РАЗРАБОТЧИК",
+    "button": "ПОСМОТРЕТЬ МОИ РАБОТЫ"
+  },
+  "projects": {
+    "interactive_placeholder": "[ Интерктивный UI-заполнитель ]"
+  },
+  "about_section": {
+    "title": "За кодом",
+    "placeholder_text": "Vi veri veniversum vivus vici   |   ® NombrePendiente 2025.   |   ", 
+    "see": "Посмотреть на GitHub"
+  },
+  "about_page": {
+    "title": "Обо мне",
+    "p1": "Я full stack разработчик, специализирующийся на создании современных масштабируемых веб-приложений от начала до конца. Работаю с такими технологиями, как React, Angular, Node.js, Express, Django, Spring Boot и Laravel — используя языки JavaScript, Python, Java/Kotlin и Ruby. Умею работать с базами данных SQL (PostgreSQL, MySQL) и NoSQL (MongoDB, Neo4j), а также исследовал ИИ и нейронные сети. Ценю чистую архитектуру, адаптивный дизайн и совместную разработку.",
+    "p2": "Мой фокус всегда на эффективных решениях, которые соответствуют реальным бизнес-целям.",
+    "p3": "Я увлекаюсь литературой, фотографией и боксом.",
+    "p4": "Я хочу, чтобы мои последние слова были: «Я могу повалить того льва.»",
+    "p5": "Навыки",
+    "p6": "ИИ и нейронные сети"
+  },
+  "contact_page": {
+    "title": "КОНТАКТЫ",
+    "intro": "Я всегда открыт для новых возможностей и сотрудничества. Если у вас есть проект или вы просто хотите поздороваться, свяжитесь со мной через социальные сети или форму ниже.",
+    "links": {
+      "email": "youremail@example.com",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "twitter": "Twitter / X",
+      "instagram": "Instagram",
+      "discord": "Discord",
+      "telegram": "Telegram",
+      "whatsapp": "WhatsApp"
+    }
+  },
+  "contact_form": {
+    "name": "Имя",
+    "email": "Электронная почта",
+    "phone": "Телефон (необязательно)",
+    "inquiry_type": "Тип запроса",
+    "message": "Сообщение",
+    "submit_button": "Отправить сообщение",
+    "success_title": "Спасибо!",
+    "success_message": "Ваше сообщение отправлено. Мы свяжемся с вами в ближайшее время.",
+    "inquiry_options": {
+      "quote": "Получить предложение",
+      "collaboration": "Предложение о сотрудничестве",
+      "feedback": "Отзывы и предложения",
+      "general": "Общий запрос",
+      "other": "Другое"
+    }
+  }
+}

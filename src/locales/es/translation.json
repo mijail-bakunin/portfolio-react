@@ -1,0 +1,66 @@
+{"nav": {
+    "name": "HORACIO VALENZUELA",
+    "home": "INICIO",
+    "blog": "BLOG",
+    "about": "SOBRE MÍ",
+    "contact": "CONTACTO"
+  },
+  "blog": {
+    "read_more": "Leer Más",
+    "back_to_blog": "← Volver al Blog",
+    "previous": "Anterior",
+    "next": "Siguiente"
+  },
+  "hero": {
+    "title": "DESARROLLADOR FULL STACK",
+    "button": "VER MI TRABAJO"
+  },
+  "projects": {
+    "interactive_placeholder": "[ Placeholder de UI Interactivo ]"
+  },
+  "about_section": {
+    "title": "Detrás del Código",
+    "placeholder_text": "Vi veri veniversum vivus vici   |   ® NombrePendiente 2025.   |   ", 
+    "see": "Ver en GitHub"
+  },
+  "about_page": {
+    "title": "Sobre mí",
+    "p1": "Soy un desarrollador full-stack especializado en construir aplicaciones web modernas y escalables de principio a fin. Trabajo con tecnologías como React, Angular, Node.js, Express, Django, Spring Boot y Laravel, utilizando lenguajes como JavaScript, Python, Java/Kotlin y Ruby. Me siento cómodo trabajando con bases de datos SQL (PostgreSQL, MySQL) y NoSQL (MongoDB, Neo4j), y también he explorado la IA y las redes neuronales. Valoro la arquitectura limpia, el diseño responsivo y el desarrollo colaborativo. Fuera del código.",
+    "p2": "Mi enfoque siempre está en entregar soluciones eficientes que se alineen con objetivos de negocio reales.",
+    "p3": "Me apasiona la literatura, la fotografía y el boxeo.",
+    "p4": "Quiero que mis últimas palabras sean: 'Puedo derribar a ese león.'",
+    "p5": "Habilidades",
+    "p6": "IA & redes neuronales"
+  },
+  "contact_page": {
+    "title": "CONTACTO",
+    "intro": "Siempre estoy abierto a nuevas oportunidades y colaboraciones. Si tienes un proyecto en mente o simplemente quieres saludar, no dudes en contactarme a través de mis redes sociales o el siguiente formulario.",
+    "links": {
+      "email": "tuemail@ejemplo.com",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "twitter": "Twitter / X",
+      "instagram": "Instagram",
+      "discord": "Discord",
+      "telegram": "Telegram",
+      "whatsapp": "WhatsApp"
+    }
+  },
+  "contact_form": {
+    "name": "Nombre",
+    "email": "Email",
+    "phone": "Teléfono (Opcional)",
+    "inquiry_type": "Motivo de Consulta",
+    "message": "Mensaje",
+    "submit_button": "Enviar Mensaje",
+    "success_title": "¡Gracias!",
+    "success_message": "Tu mensaje ha sido enviado. Te responderé en breve.",
+    "inquiry_options": {
+      "quote": "Solicitar un Presupuesto",
+      "collaboration": "Propuesta de Colaboración",
+      "feedback": "Opiniones y Sugerencias",
+      "general": "Consulta General",
+      "other": "Otro"
+    }
+  }
+}

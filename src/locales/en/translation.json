@@ -1,0 +1,71 @@
+{
+"nav": {
+    "name": "HORACIO VALENZUELA",
+    "home": "HOME",
+    "blog": "BLOG",
+    "about": "ABOUT",
+    "contact": "CONTACT"
+  },
+  "chat": {
+    "head": "Support Chat",
+    "send": "Send"
+  },
+  "blog": {
+    "read_more": "Read More",
+    "back_to_blog": "← Back to Blog",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "hero": {
+    "title": "FULL STACK DEVELOPER",
+    "button": "VIEW MY WORK"
+  },
+  "projects": {
+    "interactive_placeholder": "[ Interactive UI Placeholder ]"
+  },
+  "about_section": {
+    "title": "Behind the Code",
+    "placeholder_text": "Vi veri veniversum vivus vici   |   ® NombrePendiente 2025.   |   ", 
+    "see": " View on GitHub"
+  },
+  "about_page": {
+    "title": "About me",
+    "p1": "I’m a full-stack developer specializing in building modern, scalable web applications from end to end. I work with technologies like React, Angular, Node.js, Express, Django, Spring Boot, and Laravel—using languages such as JavaScript, Python, Java/Kotlin, and Ruby. I’m comfortable working with SQL (PostgreSQL, MySQL) and NoSQL (MongoDB, Neo4j) databases, and have also explored AI and neural networks. I value clean architecture, responsive design, and collaborative development. Outside of code.",
+    "p2": "My focus is always on delivering efficient solutions that align with real business goals.",
+    "p3": "I’m passionate about literature, photography, and boxing.",
+    "p4": "I want my final words to be: 'I can take that lion down.'",
+    "p5": "Skills",
+    "p6": "AI & Neural Networks"
+  },
+  "contact_page": {
+    "title": "CONTACT",
+    "intro": "I'm always open to new opportunities and collaborations. If you have a project in mind or just want to say hello, feel free to reach out via my social links or the form below.",
+    "links": {
+      "email": "youremail@example.com",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "twitter": "Twitter / X",
+      "instagram": "Instagram",
+      "discord": "Discord",
+      "telegram": "Telegram",
+      "whatsapp": "WhatsApp"
+    }
+  },
+  "contact_form": {
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone (Optional)",
+    "inquiry_type": "Inquiry Type",
+    "message": "Message",
+    "submit_button": "Send Message",
+    "success_title": "Thank you!",
+    "success_message": "Your message has been sent. We will get back to you shortly.",
+    "inquiry_options": {
+      "quote": "Get a Quote",
+      "collaboration": "Collaboration Proposal",
+      "feedback": "Feedback & Suggestions",
+      "general": "General Inquiry",
+      "other": "Other"
+    }
+  }
+}

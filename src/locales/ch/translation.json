@@ -1,0 +1,71 @@
+{
+ "nav": {
+    "name": "霍拉西奥·瓦伦苏埃拉",
+    "home": "首页",
+    "blog": "博客",
+    "about": "关于",
+    "contact": "联系"
+  },
+  "blog": {
+    "read_more": "阅读更多",
+    "back_to_blog": "← 返回博客",
+    "previous": "上一页",
+    "next": "下一页"
+  },
+  "chat": {
+    "head": "支持聊天",
+    "send": "发送"
+  },
+  "hero": {
+    "title": "全栈开发工程师",
+    "button": "查看我的作品"
+  },
+  "projects": {
+    "interactive_placeholder": "[ 交互式界面占位符 ]"
+  },
+  "about_section": {
+    "title": "代码背后",
+    "placeholder_text": "Vi veri veniversum vivus vici   |   ® NombrePendiente 2025.   |   ", 
+    "see": " 在 GitHub 上查看"
+  },
+  "about_page": {
+    "title": "关于我",
+    "p1": "我是一名全栈开发工程师，专注于从头到尾构建现代且可扩展的网络应用程序。我使用React、Angular、Node.js、Express、Django、Spring Boot和Laravel等技术，熟悉JavaScript、Python、Java/Kotlin和Ruby等语言。我也擅长使用SQL（PostgreSQL、MySQL）和NoSQL（MongoDB、Neo4j）数据库，并探索过人工智能和神经网络。我重视清晰的架构、响应式设计和协作开发。",
+    "p2": "我的重点始终是交付符合实际业务目标的高效解决方案。",
+    "p3": "我热爱文学、摄影和拳击。",
+    "p4": "我希望我的最后一句话是：“我能击倒那只狮子。”",
+    "p5": "技能",
+    "p6": "人工智能与神经网络"
+  },
+  "contact_page": {
+    "title": "联系",
+    "intro": "我始终欢迎新的机会和合作。如果你有项目计划或想打个招呼，欢迎通过我的社交链接或下面的表单联系我。",
+    "links": {
+      "email": "youremail@example.com",
+      "linkedin": "领英",
+      "github": "GitHub",
+      "twitter": "推特 / X",
+      "instagram": "Instagram",
+      "discord": "Discord",
+      "telegram": "Telegram",
+      "whatsapp": "WhatsApp"
+    }
+  },
+  "contact_form": {
+    "name": "姓名",
+    "email": "电子邮件",
+    "phone": "电话（可选）",
+    "inquiry_type": "咨询类型",
+    "message": "留言",
+    "submit_button": "发送消息",
+    "success_title": "谢谢！",
+    "success_message": "您的消息已发送。我们会尽快回复您。",
+    "inquiry_options": {
+      "quote": "获取报价",
+      "collaboration": "合作提案",
+      "feedback": "反馈与建议",
+      "general": "一般咨询",
+      "other": "其他"
+    }
+  }
+}

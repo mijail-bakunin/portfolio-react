@@ -1,0 +1,71 @@
+{
+"nav": {
+    "name": "ホラシオ・バレンスエラ",
+    "home": "ホーム",
+    "blog": "ブログ",
+    "about": "アバウト",
+    "contact": "コンタクト"
+  },
+  "blog": {
+    "read_more": "続きを読む",
+    "back_to_blog": "← ブログに戻る",
+    "previous": "前へ",
+    "next": "次へ"
+  },
+  "chat": {
+    "head": "サポートチャット",
+    "send": "送信"
+  },
+  "hero": {
+    "title": "フルスタック開発者",
+    "button": "私の作品を見る"
+  },
+  "projects": {
+    "interactive_placeholder": "[ インタラクティブUIプレースホルダー ]"
+  },
+  "about_section": {
+    "title": "コードの裏側",
+    "placeholder_text": "Vi veri veniversum vivus vici   |   ® NombrePendiente 2025.   |   ", 
+    "see": "GitHubで見る"
+  },
+  "about_page": {
+    "title": "私について",
+    "p1": "私はエンドツーエンドでモダンでスケーラブルなウェブアプリケーションを構築するフルスタック開発者です。React、Angular、Node.js、Express、Django、Spring Boot、Laravelなどの技術を使い、JavaScript、Python、Java/Kotlin、Rubyなどの言語に対応しています。SQL（PostgreSQL、MySQL）やNoSQL（MongoDB、Neo4j）データベースも扱い、AIやニューラルネットワークの探求もしています。クリーンアーキテクチャ、レスポンシブデザイン、協働開発を重視しています。",
+    "p2": "私の焦点は常に、実際のビジネス目標に沿った効率的なソリューションを提供することにあります。",
+    "p3": "私は文学、写真、ボクシングに情熱を持っています。",
+    "p4": "私の最後の言葉は「そのライオンを倒せる」としたいです。",
+    "p5": "スキル",
+    "p6": "AIとニューラルネットワーク"
+  },
+  "contact_page": {
+    "title": "コンタクト",
+    "intro": "新しい機会やコラボレーションにはいつでもオープンです。プロジェクトのご相談やご挨拶など、お気軽にソーシャルリンクまたは以下のフォームからご連絡ください。",
+    "links": {
+      "email": "youremail@example.com",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "twitter": "Twitter / X",
+      "instagram": "Instagram",
+      "discord": "Discord",
+      "telegram": "Telegram",
+      "whatsapp": "WhatsApp"
+    }
+  },
+  "contact_form": {
+    "name": "名前",
+    "email": "メールアドレス",
+    "phone": "電話番号（任意）",
+    "inquiry_type": "問い合わせの種類",
+    "message": "メッセージ",
+    "submit_button": "送信",
+    "success_title": "ありがとうございます！",
+    "success_message": "メッセージが送信されました。後ほどご連絡いたします。",
+    "inquiry_options": {
+      "quote": "見積もり依頼",
+      "collaboration": "コラボレーション提案",
+      "feedback": "フィードバック・提案",
+      "general": "一般的な問い合わせ",
+      "other": "その他"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+"nav": {
+    "name": "HORACIO VALENZUELA",
+    "home": "HOME",
+    "blog": "BLOG",
+    "about": "CHI SONO",
+    "contact": "CONTATTI"
+  },
+  "blog": {
+    "read_more": "Leggi di Più",
+    "back_to_blog": "← Torna al Blog",
+    "previous": "Precedente",
+    "next": "Successivo"
+  },
+  "chat": {
+      "head": "Chat di Supporto",
+      "send": "Invia"
+  },
+  "hero": {
+    "title": "SVILUPPATORE FULL STACK",
+    "button": "VEDI I MIEI LAVORI"
+  },
+  "projects": {
+    "interactive_placeholder": "[ Segnaposto UI Interattiva ]"
+  },
+  "about_section": {
+    "title": "Dietro il Codice",
+    "placeholder_text": "Vi veri veniversum vivus vici   |   ® NombrePendiente 2025.   |   ", 
+    "see": "Vedi su GitHub"
+  },
+  "about_page": {
+    "title": "Chi sono",
+    "p1": "Sono uno sviluppatore full stack specializzato nella realizzazione di applicazioni web moderne e scalabili, dalla progettazione alla messa in produzione. Lavoro con tecnologie come React, Angular, Node.js, Express, Django, Spring Boot e Laravel — utilizzando linguaggi come JavaScript, Python, Java/Kotlin e Ruby. Ho esperienza con database SQL (PostgreSQL, MySQL) e NoSQL (MongoDB, Neo4j), e ho anche esplorato l’intelligenza artificiale e le reti neurali. Valorizzo un’architettura pulita, il design responsivo e lo sviluppo collaborativo.",
+    "p2": "Il mio focus è sempre sulla consegna di soluzioni efficienti che si allineano con obiettivi di business reali.",
+    "p3": "Sono appassionato di letteratura, fotografia e boxe.",
+    "p4": "Voglio che le mie ultime parole siano: 'Posso abbattere quel leone.'",
+    "p5": "Competenze",
+    "p6": "IA e Reti Neurali"
+  },
+  "contact_page": {
+    "title": "CONTATTI",
+    "intro": "Sono sempre aperto a nuove opportunità e collaborazioni. Se hai un progetto in mente o vuoi semplicemente salutare, sentiti libero di contattarmi tramite i miei link social o il modulo sottostante.",
+    "links": {
+      "email": "tuoemail@esempio.com",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "twitter": "Twitter / X",
+      "instagram": "Instagram",
+      "discord": "Discord",
+      "telegram": "Telegram",
+      "whatsapp": "WhatsApp"
+    }
+  },
+  "contact_form": {
+    "name": "Nome",
+    "email": "Email",
+    "phone": "Telefono (Opzionale)",
+    "inquiry_type": "Tipo di richiesta",
+    "message": "Messaggio",
+    "submit_button": "Invia Messaggio",
+    "success_title": "Grazie!",
+    "success_message": "Il tuo messaggio è stato inviato. Ti risponderemo al più presto.",
+    "inquiry_options": {
+      "quote": "Richiedi un preventivo",
+      "collaboration": "Proposta di collaborazione",
+      "feedback": "Feedback e suggerimenti",
+      "general": "Richiesta generale",
+      "other": "Altro"
+    }
+  }
+}
